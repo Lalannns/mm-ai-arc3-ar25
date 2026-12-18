@@ -1,0 +1,34 @@
+{
+  "model": "LiquidAI/LFM3-VL-2B-MLX-4bit",
+  "sample_size": 40,
+  "correct": 18,
+  "incorrect": 22,
+  "invalid_predictions": 4,
+  "accuracy": 0.45,
+  "balanced_accuracy": 0.45,
+  "identical_metrics": {
+    "support": 20,
+    "true_positive": 0,
+    "false_positive": 0,
+    "false_negative": 20,
+    "precision": 0,
+    "recall": 0.0,
+    "f1": 0
+  },
+  "different_metrics": {
+    "support": 20,
+    "true_positive": 18,
+    "false_positive": 18,
+    "false_negative": 2,
+    "precision": 0.5,
+    "recall": 0.9,
+    "f1": 0.6428571428571429
+  },
+  "model_load_seconds": 1.672551155090332,
+  "mean_inference_seconds": 0.3989297032356262,
+  "mean_peak_memory": 1.8783436544,
+  "evaluation_type": "binary visual state comparison",
+  "seed": 42,
+  "temperature": 0.0,
+  "thinking_enabled": false
+}

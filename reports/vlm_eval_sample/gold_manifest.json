@@ -1,0 +1,322 @@
+[
+  {
+    "sample_id": "sample_01",
+    "experiment_id": "EXP_L1_C_017",
+    "ground_truth": "IDENTICAL",
+    "initial_image": "input_images/sample_01_initial.png",
+    "final_image": "input_images/sample_01_final.png",
+    "original_outcome": "no_visible_change"
+  },
+  {
+    "sample_id": "sample_02",
+    "experiment_id": "EXP_L1_C_024",
+    "ground_truth": "IDENTICAL",
+    "initial_image": "input_images/sample_02_initial.png",
+    "final_image": "input_images/sample_02_final.png",
+    "original_outcome": "no_visible_change"
+  },
+  {
+    "sample_id": "sample_03",
+    "experiment_id": "EXP2_L1_C2_017",
+    "ground_truth": "IDENTICAL",
+    "initial_image": "input_images/sample_03_initial.png",
+    "final_image": "input_images/sample_03_final.png",
+    "original_outcome": "no_visible_change"
+  },
+  {
+    "sample_id": "sample_04",
+    "experiment_id": "L1_MOVE_00",
+    "ground_truth": "IDENTICAL",
+    "initial_image": "input_images/sample_04_initial.png",
+    "final_image": "input_images/sample_04_final.png",
+    "original_outcome": "no_visible_change"
+  },
+  {
+    "sample_id": "sample_05",
+    "experiment_id": "EXP_L1_C_072",
+    "ground_truth": "IDENTICAL",
+    "initial_image": "input_images/sample_05_initial.png",
+    "final_image": "input_images/sample_05_final.png",
+    "original_outcome": "no_visible_change"
+  },
+  {
+    "sample_id": "sample_06",
+    "experiment_id": "EXP_L1_C_033",
+    "ground_truth": "IDENTICAL",
+    "initial_image": "input_images/sample_06_initial.png",
+    "final_image": "input_images/sample_06_final.png",
+    "original_outcome": "no_visible_change"
+  },
+  {
+    "sample_id": "sample_07",
+    "experiment_id": "EXP2_L1_C2_000",
+    "ground_truth": "IDENTICAL",
+    "initial_image": "input_images/sample_07_initial.png",
+    "final_image": "input_images/sample_07_final.png",
+    "original_outcome": "no_visible_change"
+  },
+  {
+    "sample_id": "sample_08",
+    "experiment_id": "E04_click_obj04_c0",
+    "ground_truth": "IDENTICAL",
+    "initial_image": "input_images/sample_08_initial.png",
+    "final_image": "input_images/sample_08_final.png",
+    "original_outcome": "no_visible_change"
+  },
+  {
+    "sample_id": "sample_09",
+    "experiment_id": "EXP2_L1_C2_136",
+    "ground_truth": "IDENTICAL",
+    "initial_image": "input_images/sample_09_initial.png",
+    "final_image": "input_images/sample_09_final.png",
+    "original_outcome": "no_visible_change"
+  },
+  {
+    "sample_id": "sample_10",
+    "experiment_id": "EXP2_L1_C2_112",
+    "ground_truth": "IDENTICAL",
+    "initial_image": "input_images/sample_10_initial.png",
+    "final_image": "input_images/sample_10_final.png",
+    "original_outcome": "no_visible_change"
+  },
+  {
+    "sample_id": "sample_11",
+    "experiment_id": "EXP2_L1_C2_073",
+    "ground_truth": "IDENTICAL",
+    "initial_image": "input_images/sample_11_initial.png",
+    "final_image": "input_images/sample_11_final.png",
+    "original_outcome": "no_visible_change"
+  },
+  {
+    "sample_id": "sample_12",
+    "experiment_id": "E04_click_obj05_c0",
+    "ground_truth": "IDENTICAL",
+    "initial_image": "input_images/sample_12_initial.png",
+    "final_image": "input_images/sample_12_final.png",
+    "original_outcome": "no_visible_change"
+  },
+  {
+    "sample_id": "sample_13",
+    "experiment_id": "EXP2_L1_C2_096",
+    "ground_truth": "IDENTICAL",
+    "initial_image": "input_images/sample_13_initial.png",
+    "final_image": "input_images/sample_13_final.png",
+    "original_outcome": "no_visible_change"
+  },
+  {
+    "sample_id": "sample_14",
+    "experiment_id": "EXP_L1_C_049",
+    "ground_truth": "IDENTICAL",
+    "initial_image": "input_images/sample_14_initial.png",
+    "final_image": "input_images/sample_14_final.png",
+    "original_outcome": "no_visible_change"
+  },
+  {
+    "sample_id": "sample_15",
+    "experiment_id": "E04_click_obj06_c0",
+    "ground_truth": "IDENTICAL",
+    "initial_image": "input_images/sample_15_initial.png",
+    "final_image": "input_images/sample_15_final.png",
+    "original_outcome": "no_visible_change"
+  },
+  {
+    "sample_id": "sample_16",
+    "experiment_id": "EXP_L1_C_025",
+    "ground_truth": "IDENTICAL",
+    "initial_image": "input_images/sample_16_initial.png",
+    "final_image": "input_images/sample_16_final.png",
+    "original_outcome": "no_visible_change"
+  },
+  {
+    "sample_id": "sample_17",
+    "experiment_id": "EXP_L1_C_048",
+    "ground_truth": "IDENTICAL",
+    "initial_image": "input_images/sample_17_initial.png",
+    "final_image": "input_images/sample_17_final.png",
+    "original_outcome": "no_visible_change"
+  },
+  {
+    "sample_id": "sample_18",
+    "experiment_id": "EXP2_L1_C2_076",
+    "ground_truth": "IDENTICAL",
+    "initial_image": "input_images/sample_18_initial.png",
+    "final_image": "input_images/sample_18_final.png",
+    "original_outcome": "no_visible_change"
+  },
+  {
+    "sample_id": "sample_19",
+    "experiment_id": "EXP_L1_C_008",
+    "ground_truth": "IDENTICAL",
+    "initial_image": "input_images/sample_19_initial.png",
+    "final_image": "input_images/sample_19_final.png",
+    "original_outcome": "no_visible_change"
+  },
+  {
+    "sample_id": "sample_20",
+    "experiment_id": "EXP2_L1_C2_109",
+    "ground_truth": "IDENTICAL",
+    "initial_image": "input_images/sample_20_initial.png",
+    "final_image": "input_images/sample_20_final.png",
+    "original_outcome": "no_visible_change"
+  },
+  {
+    "sample_id": "sample_21",
+    "experiment_id": "EXP2_L2_CU_135",
+    "ground_truth": "DIFFERENT",
+    "initial_image": "input_images/sample_21_initial.png",
+    "final_image": "input_images/sample_21_final.png",
+    "original_outcome": "changed"
+  },
+  {
+    "sample_id": "sample_22",
+    "experiment_id": "EXP_L0_P2_029",
+    "ground_truth": "DIFFERENT",
+    "initial_image": "input_images/sample_22_initial.png",
+    "final_image": "input_images/sample_22_final.png",
+    "original_outcome": "changed"
+  },
+  {
+    "sample_id": "sample_23",
+    "experiment_id": "BATCH_S0_O00058",
+    "ground_truth": "DIFFERENT",
+    "initial_image": "input_images/sample_23_initial.png",
+    "final_image": "input_images/sample_23_final.png",
+    "original_outcome": "changed"
+  },
+  {
+    "sample_id": "sample_24",
+    "experiment_id": "EXP_L2_C_064",
+    "ground_truth": "DIFFERENT",
+    "initial_image": "input_images/sample_24_initial.png",
+    "final_image": "input_images/sample_24_final.png",
+    "original_outcome": "changed"
+  },
+  {
+    "sample_id": "sample_25",
+    "experiment_id": "EXP2_L1_C2_059",
+    "ground_truth": "DIFFERENT",
+    "initial_image": "input_images/sample_25_initial.png",
+    "final_image": "input_images/sample_25_final.png",
+    "original_outcome": "changed"
+  },
+  {
+    "sample_id": "sample_26",
+    "experiment_id": "EXP_L1_C_038",
+    "ground_truth": "DIFFERENT",
+    "initial_image": "input_images/sample_26_initial.png",
+    "final_image": "input_images/sample_26_final.png",
+    "original_outcome": "changed"
+  },
+  {
+    "sample_id": "sample_27",
+    "experiment_id": "EXP2_L2_CU_150",
+    "ground_truth": "DIFFERENT",
+    "initial_image": "input_images/sample_27_initial.png",
+    "final_image": "input_images/sample_27_final.png",
+    "original_outcome": "changed"
+  },
+  {
+    "sample_id": "sample_28",
+    "experiment_id": "BATCH_S0_O00142",
+    "ground_truth": "DIFFERENT",
+    "initial_image": "input_images/sample_28_initial.png",
+    "final_image": "input_images/sample_28_final.png",
+    "original_outcome": "changed"
+  },
+  {
+    "sample_id": "sample_29",
+    "experiment_id": "EXP2_L1_C2_018",
+    "ground_truth": "DIFFERENT",
+    "initial_image": "input_images/sample_29_initial.png",
+    "final_image": "input_images/sample_29_final.png",
+    "original_outcome": "changed"
+  },
+  {
+    "sample_id": "sample_30",
+    "experiment_id": "BATCH_S0_O00169",
+    "ground_truth": "DIFFERENT",
+    "initial_image": "input_images/sample_30_initial.png",
+    "final_image": "input_images/sample_30_final.png",
+    "original_outcome": "changed"
+  },
+  {
+    "sample_id": "sample_31",
+    "experiment_id": "EXP2_L2_CU_089",
+    "ground_truth": "DIFFERENT",
+    "initial_image": "input_images/sample_31_initial.png",
+    "final_image": "input_images/sample_31_final.png",
+    "original_outcome": "changed"
+  },
+  {
+    "sample_id": "sample_32",
+    "experiment_id": "BATCH_S0_O00135",
+    "ground_truth": "DIFFERENT",
+    "initial_image": "input_images/sample_32_initial.png",
+    "final_image": "input_images/sample_32_final.png",
+    "original_outcome": "changed"
+  },
+  {
+    "sample_id": "sample_33",
+    "experiment_id": "EXP_L1_C_006",
+    "ground_truth": "DIFFERENT",
+    "initial_image": "input_images/sample_33_initial.png",
+    "final_image": "input_images/sample_33_final.png",
+    "original_outcome": "changed"
+  },
+  {
+    "sample_id": "sample_34",
+    "experiment_id": "EXP2_L0_T3_024",
+    "ground_truth": "DIFFERENT",
+    "initial_image": "input_images/sample_34_initial.png",
+    "final_image": "input_images/sample_34_final.png",
+    "original_outcome": "changed"
+  },
+  {
+    "sample_id": "sample_35",
+    "experiment_id": "BATCH_S0_O00038",
+    "ground_truth": "DIFFERENT",
+    "initial_image": "input_images/sample_35_initial.png",
+    "final_image": "input_images/sample_35_final.png",
+    "original_outcome": "changed"
+  },
+  {
+    "sample_id": "sample_36",
+    "experiment_id": "EXP2_L1_C2_111",
+    "ground_truth": "DIFFERENT",
+    "initial_image": "input_images/sample_36_initial.png",
+    "final_image": "input_images/sample_36_final.png",
+    "original_outcome": "changed"
+  },
+  {
+    "sample_id": "sample_37",
+    "experiment_id": "L1_CLK_09",
+    "ground_truth": "DIFFERENT",
+    "initial_image": "input_images/sample_37_initial.png",
+    "final_image": "input_images/sample_37_final.png",
+    "original_outcome": "changed"
+  },
+  {
+    "sample_id": "sample_38",
+    "experiment_id": "L2_UNDO_03",
+    "ground_truth": "DIFFERENT",
+    "initial_image": "input_images/sample_38_initial.png",
+    "final_image": "input_images/sample_38_final.png",
+    "original_outcome": "changed"
+  },
+  {
+    "sample_id": "sample_39",
+    "experiment_id": "EXP2_L2_CU_025",
+    "ground_truth": "DIFFERENT",
+    "initial_image": "input_images/sample_39_initial.png",
+    "final_image": "input_images/sample_39_final.png",
+    "original_outcome": "changed"
+  },
+  {
+    "sample_id": "sample_40",
+    "experiment_id": "EXP2_L0_T3_035",
+    "ground_truth": "DIFFERENT",
+    "initial_image": "input_images/sample_40_initial.png",
+    "final_image": "input_images/sample_40_final.png",
+    "original_outcome": "changed"
+  }
+]

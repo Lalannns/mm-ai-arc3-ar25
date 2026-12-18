@@ -1,0 +1,982 @@
+{
+  "source": "data/parquet/ar25_experiment_qa_submission_embedded.parquet",
+  "source_rows": 1021,
+  "unique_visual_pairs": 108,
+  "split_method": "deterministic grouped visual-pair split",
+  "split_seed_identifier": "AR25_SPLIT_V1",
+  "task": "initial-final visual grid comparison",
+  "examples": [
+    {
+      "pair_hash": "025cf88fa8eff27f5b446c2846c2d24aac639f4bf30602b3d965a2a51ec11285",
+      "experiment_id": "EXP_L1_C_014",
+      "source_run": "20261122T195612Z_multistate_sweep_s0",
+      "outcome": "changed",
+      "original_record_count": 22,
+      "split": "train",
+      "changed_cells": 379
+    },
+    {
+      "pair_hash": "070bccdf662ab97c4b1af3fbe24ed70783f433f3c087dd0f852f3315a5c31df7",
+      "experiment_id": "EXP_L1_C_069",
+      "source_run": "20261122T195612Z_multistate_sweep_s0",
+      "outcome": "changed",
+      "original_record_count": 2,
+      "split": "train",
+      "changed_cells": 110
+    },
+    {
+      "pair_hash": "1017e8caee7c8190130cc1ebc8aca6e02de9ce9358ec5cecfa6020599600a6e0",
+      "experiment_id": "BATCH_S0_O00073",
+      "source_run": "20261122T191859Z",
+      "outcome": "changed",
+      "original_record_count": 21,
+      "split": "train",
+      "changed_cells": 111
+    },
+    {
+      "pair_hash": "1067feea74783123879e2d1a1dbd5fe4b1559848d283743f92d5c7884e1b5d96",
+      "experiment_id": "BATCH_S0_O00201",
+      "source_run": "20261122T191859Z",
+      "outcome": "changed",
+      "original_record_count": 4,
+      "split": "train",
+      "changed_cells": 116
+    },
+    {
+      "pair_hash": "11e1c54c902928b5b55bf5c246d30bc4df87c2e7f1c3b7515d200b469204f01b",
+      "experiment_id": "EXP2_L1_C2_125",
+      "source_run": "20261122T195633Z_multistate_wave2_s0",
+      "outcome": "changed",
+      "original_record_count": 2,
+      "split": "train",
+      "changed_cells": 127
+    },
+    {
+      "pair_hash": "171587ab0933bc31943a5a62280912e8ffffe17a4091fff6c8156fd4291e95aa",
+      "experiment_id": "BATCH_S0_O00127",
+      "source_run": "20261122T191859Z",
+      "outcome": "changed",
+      "original_record_count": 6,
+      "split": "train",
+      "changed_cells": 117
+    },
+    {
+      "pair_hash": "1d4261416209178fd158f3fef47371e64ee1b4f70cde550d464495b42f757c84",
+      "experiment_id": "L2_E06_ACTION5_x2",
+      "source_run": "level2_20261120T020357Z",
+      "outcome": "changed",
+      "original_record_count": 1,
+      "split": "train",
+      "changed_cells": 2
+    },
+    {
+      "pair_hash": "1f13c44ff698df0ccbd47d59f0607904dee1102468554d2634b7a3efaadfa059",
+      "experiment_id": "L2_E06_click_grey_then_ACTION2",
+      "source_run": "level2_20261120T020357Z",
+      "outcome": "changed",
+      "original_record_count": 1,
+      "split": "train",
+      "changed_cells": 200
+    },
+    {
+      "pair_hash": "27075bff79aed3e0e08482007f8511a2996b7ff84a53e54dff770d519e05ec6d",
+      "experiment_id": "EXP_L0_P2_013",
+      "source_run": "20261122T195612Z_multistate_sweep_s0",
+      "outcome": "changed",
+      "original_record_count": 5,
+      "split": "train",
+      "changed_cells": 182
+    },
+    {
+      "pair_hash": "29a24b45d5d02b63242d27f61f7c7b265176adfcc355d31394c4255acd4b45d4",
+      "experiment_id": "EXP2_L0_T3_016",
+      "source_run": "20261122T195633Z_multistate_wave2_s0",
+      "outcome": "changed",
+      "original_record_count": 9,
+      "split": "train",
+      "changed_cells": 147
+    },
+    {
+      "pair_hash": "2c7fa7fac018c2dbc4c25a2087ba76d2a785a282a8ac1dcd2962c8dfc75c6fac",
+      "experiment_id": "EXP2_L0_T3_090",
+      "source_run": "20261122T195633Z_multistate_wave2_s0",
+      "outcome": "changed",
+      "original_record_count": 6,
+      "split": "train",
+      "changed_cells": 153
+    },
+    {
+      "pair_hash": "3118a3a8415cb12d0046fdeee084773fdcb88e5ecac8c794eeed41e1b16a13fb",
+      "experiment_id": "E02_ACTION2_x3",
+      "source_run": "20261120T012831Z",
+      "outcome": "changed",
+      "original_record_count": 3,
+      "split": "train",
+      "changed_cells": 183
+    },
+    {
+      "pair_hash": "3b42523c5b6424900b236ec6f8c353ede9d8235ff51e225d9b5eef52f420156a",
+      "experiment_id": "E05_ACTION3_run2",
+      "source_run": "20261120T012831Z",
+      "outcome": "changed",
+      "original_record_count": 4,
+      "split": "train",
+      "changed_cells": 146
+    },
+    {
+      "pair_hash": "3bf10b95c0b0d79c7d497d179716f8b4c175c0518ff7a403923eeed355edb344",
+      "experiment_id": "EXP2_L0_T3_093",
+      "source_run": "20261122T195633Z_multistate_wave2_s0",
+      "outcome": "changed",
+      "original_record_count": 3,
+      "split": "train",
+      "changed_cells": 155
+    },
+    {
+      "pair_hash": "3c473af6b2c806983ab0eb3d768ecbea3744e500447d86d78931520c4f2979af",
+      "experiment_id": "BATCH_S0_O00228",
+      "source_run": "20261122T191859Z",
+      "outcome": "changed",
+      "original_record_count": 2,
+      "split": "train",
+      "changed_cells": 184
+    },
+    {
+      "pair_hash": "3cc27f6cbbbc5162c19fe0b30deced49c87cc703d966e71922d6ded80ddca900",
+      "experiment_id": "BATCH_S0_O00003",
+      "source_run": "20261122T191859Z",
+      "outcome": "changed",
+      "original_record_count": 6,
+      "split": "train",
+      "changed_cells": 183
+    },
+    {
+      "pair_hash": "3ceeca6bf97f8eec790f1518e6f42185bfe14874cf620a597cf9793a589ecb68",
+      "experiment_id": "BATCH_S0_O00223",
+      "source_run": "20261122T191859Z",
+      "outcome": "changed",
+      "original_record_count": 1,
+      "split": "train",
+      "changed_cells": 4
+    },
+    {
+      "pair_hash": "3f9326eab49ea7e5feca3e6d8d5cd043bcc1796121976ba58c6b25971a3f2301",
+      "experiment_id": "BATCH_S0_O00056",
+      "source_run": "20261122T191859Z",
+      "outcome": "changed",
+      "original_record_count": 21,
+      "split": "train",
+      "changed_cells": 111
+    },
+    {
+      "pair_hash": "41232ae16135cc6cb12e7f1f60b32bd59ea8ca78c68768cf69267231bd3d6cb1",
+      "experiment_id": "BATCH_S0_O00235",
+      "source_run": "20261122T191859Z",
+      "outcome": "changed",
+      "original_record_count": 2,
+      "split": "train",
+      "changed_cells": 184
+    },
+    {
+      "pair_hash": "4211097a9bbcda8fd1789b726769f4ada2153d24864acc8e9a586924daba661b",
+      "experiment_id": "L0_PUSH_01",
+      "source_run": "20261122T195454Z_level0_core_s0",
+      "outcome": "changed",
+      "original_record_count": 1,
+      "split": "train",
+      "changed_cells": 186
+    },
+    {
+      "pair_hash": "43f28795969d01c5aa70002314832d9db5704be7b574b0915c78e4edaafefe68",
+      "experiment_id": "BATCH_S0_O00189",
+      "source_run": "20261122T191859Z",
+      "outcome": "changed",
+      "original_record_count": 4,
+      "split": "train",
+      "changed_cells": 146
+    },
+    {
+      "pair_hash": "4523a0c1d9cdde43d414d75be5a4a73144d161a6c1da1b23f34aa07db822570d",
+      "experiment_id": "EXP2_L2_CU_132",
+      "source_run": "20261122T195633Z_multistate_wave2_s0",
+      "outcome": "changed",
+      "original_record_count": 10,
+      "split": "train",
+      "changed_cells": 108
+    },
+    {
+      "pair_hash": "4736c8d41b0c3ebe9b1d5bacf7dae7549f7fc96c84afc7c69ac9384c631ec094",
+      "experiment_id": "BATCH_S0_O00158",
+      "source_run": "20261122T191859Z",
+      "outcome": "changed",
+      "original_record_count": 4,
+      "split": "train",
+      "changed_cells": 147
+    },
+    {
+      "pair_hash": "47c2d47c54326e99a3b5793a0639396b251a8097722f678cb545757f60527352",
+      "experiment_id": "BATCH_S0_O00168",
+      "source_run": "20261122T191859Z",
+      "outcome": "changed",
+      "original_record_count": 22,
+      "split": "train",
+      "changed_cells": 111
+    },
+    {
+      "pair_hash": "4966a28adcb807fd57ff0adffc25f82e6e1cbe9c09c9f01322e67c2fd2d7b85a",
+      "experiment_id": "L2_DIR_02",
+      "source_run": "20261122T195458Z_level2_branch_s0",
+      "outcome": "changed",
+      "original_record_count": 1,
+      "split": "train",
+      "changed_cells": 129
+    },
+    {
+      "pair_hash": "536e0fe324899c97d6f06e6689917bf02c5d6edf77a410465b68b4356efc6914",
+      "experiment_id": "L2_CLK_01",
+      "source_run": "20261122T195458Z_level2_branch_s0",
+      "outcome": "changed",
+      "original_record_count": 10,
+      "split": "train",
+      "changed_cells": 72
+    },
+    {
+      "pair_hash": "5a6fb270667322af654ac09da28b138997961640f0bfd0c2f3ac1d0ebcab5e37",
+      "experiment_id": "BATCH_S0_O00005",
+      "source_run": "20261122T191859Z",
+      "outcome": "changed",
+      "original_record_count": 19,
+      "split": "train",
+      "changed_cells": 110
+    },
+    {
+      "pair_hash": "5b90c9dead8e3fcbf1c56fe9ea04adab67053f0b259c29f610bef00b675229a5",
+      "experiment_id": "BATCH_S0_O00217",
+      "source_run": "20261122T191859Z",
+      "outcome": "changed",
+      "original_record_count": 5,
+      "split": "train",
+      "changed_cells": 148
+    },
+    {
+      "pair_hash": "5c9aa5f582d4d6f2715acc5906c1f04f23aabd02c8c6378d8e407bab24e9fd9a",
+      "experiment_id": "BATCH_S0_O00230",
+      "source_run": "20261122T191859Z",
+      "outcome": "changed",
+      "original_record_count": 1,
+      "split": "train",
+      "changed_cells": 148
+    },
+    {
+      "pair_hash": "5ed6f97d34e045007d434e39beccd2802445c6c6ad70179ec0e14486efac337a",
+      "experiment_id": "L2_E02_ACTION3_x5",
+      "source_run": "level2_20261120T015752Z",
+      "outcome": "changed",
+      "original_record_count": 1,
+      "split": "train",
+      "changed_cells": 419
+    },
+    {
+      "pair_hash": "5f3fbda91d10a09138937278647e4033960b6643c3e552943d865c9abe9fc314",
+      "experiment_id": "BATCH_S0_O00240",
+      "source_run": "20261122T191859Z",
+      "outcome": "changed",
+      "original_record_count": 2,
+      "split": "train",
+      "changed_cells": 184
+    },
+    {
+      "pair_hash": "61a663b89e5e967514561d39e67a4daaef047cb3ee18c348e8bb976aad5c4a8d",
+      "experiment_id": "EXP_L0_P2_007",
+      "source_run": "20261122T195612Z_multistate_sweep_s0",
+      "outcome": "changed",
+      "original_record_count": 5,
+      "split": "train",
+      "changed_cells": 146
+    },
+    {
+      "pair_hash": "6644d48d6de0610a3da5f975edfcbefdd06b304d19f757e4a822ec1bb9c28ade",
+      "experiment_id": "L2_E04_click_background",
+      "source_run": "level2_20261120T015752Z",
+      "outcome": "no_visible_change",
+      "original_record_count": 13,
+      "split": "train",
+      "changed_cells": 0
+    },
+    {
+      "pair_hash": "69b3adf2caeaf1f832d6111c7f228809f050c4fe41ea709b115130554db1af63",
+      "experiment_id": "L2_E03_ACTION5_then_ACTION1",
+      "source_run": "level2_20261120T015752Z",
+      "outcome": "changed",
+      "original_record_count": 1,
+      "split": "train",
+      "changed_cells": 201
+    },
+    {
+      "pair_hash": "6d37605ab182042fcfe8d75ca954676713a05a329857a62c13be3761f88185d8",
+      "experiment_id": "BATCH_S0_O00192",
+      "source_run": "20261122T191859Z",
+      "outcome": "changed",
+      "original_record_count": 4,
+      "split": "train",
+      "changed_cells": 146
+    },
+    {
+      "pair_hash": "802fd0425e8cc5f328c56b183f451750adc9c32925d89d9fb9fbe808eb361190",
+      "experiment_id": "L2_DIR_03",
+      "source_run": "20261122T195458Z_level2_branch_s0",
+      "outcome": "changed",
+      "original_record_count": 1,
+      "split": "train",
+      "changed_cells": 129
+    },
+    {
+      "pair_hash": "811916b63f92fd235fe35171de6edd9aa791709a9d2a62eb55ba447377e40f13",
+      "experiment_id": "L2_E02_ACTION4_x5",
+      "source_run": "level2_20261120T015752Z",
+      "outcome": "changed",
+      "original_record_count": 1,
+      "split": "train",
+      "changed_cells": 459
+    },
+    {
+      "pair_hash": "82ca1a4549acd895d677375cd9b5c67c2ddf07f030efa15dce2bd519c2d69280",
+      "experiment_id": "L1_CLK_07",
+      "source_run": "20261122T195456Z_level1_branch_s0",
+      "outcome": "changed",
+      "original_record_count": 8,
+      "split": "train",
+      "changed_cells": 30
+    },
+    {
+      "pair_hash": "84f6e2761fe3f546b4161d28ac25c19588575958d79636bc499fb7097035d682",
+      "experiment_id": "E09_yellow_onto_static_L",
+      "source_run": "20261120T013551Z",
+      "outcome": "level_progress",
+      "original_record_count": 4,
+      "split": "train",
+      "changed_cells": 685
+    },
+    {
+      "pair_hash": "8a6e4b7c32b565ea36fbae169ec866ef7c595d3f10f02bc789d4f73eb9789f4e",
+      "experiment_id": "EXP_L0_P2_003",
+      "source_run": "20261122T195612Z_multistate_sweep_s0",
+      "outcome": "changed",
+      "original_record_count": 4,
+      "split": "train",
+      "changed_cells": 182
+    },
+    {
+      "pair_hash": "8b430ed5f88f4d3d8f79e50a9a9c35e4a17ceb03852b4bd77fcdce9ccb7b0941",
+      "experiment_id": "EXP_0006",
+      "source_run": "20261122T191754Z",
+      "outcome": "changed",
+      "original_record_count": 4,
+      "split": "train",
+      "changed_cells": 183
+    },
+    {
+      "pair_hash": "8b46bf2cd6ae1a4c68ec90c5d2320e2f94a336742e77d6d19d759d27ebb89d5b",
+      "experiment_id": "BATCH_S0_O00040",
+      "source_run": "20261122T191859Z",
+      "outcome": "changed",
+      "original_record_count": 19,
+      "split": "train",
+      "changed_cells": 3
+    },
+    {
+      "pair_hash": "8c90fcfde9d3253bc383052ae3989f79a574555cc6418a8709ccb54e784916a4",
+      "experiment_id": "L2_E03_ACTION5_then_ACTION3",
+      "source_run": "level2_20261120T015752Z",
+      "outcome": "changed",
+      "original_record_count": 1,
+      "split": "train",
+      "changed_cells": 167
+    },
+    {
+      "pair_hash": "8dfdf805892e1d704245ac67300c40bf57cd73df059311f4d532550305319626",
+      "experiment_id": "EXP_L2_C_072",
+      "source_run": "20261122T195612Z_multistate_sweep_s0",
+      "outcome": "changed",
+      "original_record_count": 24,
+      "split": "train",
+      "changed_cells": 91
+    },
+    {
+      "pair_hash": "8e50952bc23834262f30d2229b0a2b6aae6483edb77a6d6d156bad7670894e54",
+      "experiment_id": "BATCH_S0_O00147",
+      "source_run": "20261122T191859Z",
+      "outcome": "changed",
+      "original_record_count": 9,
+      "split": "train",
+      "changed_cells": 183
+    },
+    {
+      "pair_hash": "957c6eb071166312b539c19a4217108924326c0cf3ed00683ef0bf4c888c2c6b",
+      "experiment_id": "EXP_L2_C_002",
+      "source_run": "20261122T195612Z_multistate_sweep_s0",
+      "outcome": "changed",
+      "original_record_count": 24,
+      "split": "train",
+      "changed_cells": 73
+    },
+    {
+      "pair_hash": "991d02753f6bcee024bb9d5e1077195d6444c16adece33a62004852c254f4d0e",
+      "experiment_id": "E07_random_walk_30",
+      "source_run": "20261120T012831Z",
+      "outcome": "changed",
+      "original_record_count": 1,
+      "split": "train",
+      "changed_cells": 124
+    },
+    {
+      "pair_hash": "9c7ba838efb310c1eef121b5df9770a1dbfd574b1fd2d61b04f3a489c56d943f",
+      "experiment_id": "BATCH_S0_O00246",
+      "source_run": "20261122T191859Z",
+      "outcome": "changed",
+      "original_record_count": 9,
+      "split": "train",
+      "changed_cells": 147
+    },
+    {
+      "pair_hash": "9f78575316fef0b8134c3fd99eb1efe6749303566145f833262af47439122549",
+      "experiment_id": "L1_TO_L2_CLK",
+      "source_run": "20261122T195456Z_level1_branch_s0",
+      "outcome": "changed",
+      "original_record_count": 1,
+      "split": "train",
+      "changed_cells": 495
+    },
+    {
+      "pair_hash": "a07f7a2194aeeca314a2b3f9dc22231854be25260dbe8bc292b58e4a89eee485",
+      "experiment_id": "L1_CLK_09",
+      "source_run": "20261122T195456Z_level1_branch_s0",
+      "outcome": "changed",
+      "original_record_count": 2,
+      "split": "train",
+      "changed_cells": 1
+    },
+    {
+      "pair_hash": "a17ec57e0511024dd70cd3dc4f99a987650030baf551a76cff07f184141c29c2",
+      "experiment_id": "EXP_0009",
+      "source_run": "20261122T191754Z",
+      "outcome": "changed",
+      "original_record_count": 1,
+      "split": "train",
+      "changed_cells": 120
+    },
+    {
+      "pair_hash": "a20214360a6d1aa7d58567f35b6744663ff5f2b25281c3da4bddb3e8b1398504",
+      "experiment_id": "EXP2_L0_T3_094",
+      "source_run": "20261122T195633Z_multistate_wave2_s0",
+      "outcome": "changed",
+      "original_record_count": 4,
+      "split": "train",
+      "changed_cells": 117
+    },
+    {
+      "pair_hash": "a25867d61b60e971407abaf13f9cdd0531a36dd13ba3b1e12bb92917498917b2",
+      "experiment_id": "BATCH_S0_O00219",
+      "source_run": "20261122T191859Z",
+      "outcome": "changed",
+      "original_record_count": 2,
+      "split": "train",
+      "changed_cells": 184
+    },
+    {
+      "pair_hash": "a6759e9cab2ecc765242f94de58a0a50615580351dd8139d6ce3e84ae9256eb8",
+      "experiment_id": "BATCH_S0_O00216",
+      "source_run": "20261122T191859Z",
+      "outcome": "changed",
+      "original_record_count": 1,
+      "split": "train",
+      "changed_cells": 184
+    },
+    {
+      "pair_hash": "aafd10aab89d72cac85f773ea7309c73eb2382f6b7a9b616d87a0e4295eaaf14",
+      "experiment_id": "L2_E01_ACTION3",
+      "source_run": "level2_20261120T015752Z",
+      "outcome": "changed",
+      "original_record_count": 2,
+      "split": "train",
+      "changed_cells": 487
+    },
+    {
+      "pair_hash": "acd5351f7ada67795d7189ee0839db6af8d35181c31659b99b6e4b0c131af8d3",
+      "experiment_id": "EXP2_L1_C2_091",
+      "source_run": "20261122T195633Z_multistate_wave2_s0",
+      "outcome": "changed",
+      "original_record_count": 34,
+      "split": "train",
+      "changed_cells": 443
+    },
+    {
+      "pair_hash": "af840439f3b982552c59795b0570889577e50a7dfec5a23684116324bc5fd819",
+      "experiment_id": "BATCH_S0_O00232",
+      "source_run": "20261122T191859Z",
+      "outcome": "changed",
+      "original_record_count": 2,
+      "split": "train",
+      "changed_cells": 148
+    },
+    {
+      "pair_hash": "b184a0c08ae7b476f232c8577b40dbabe7a858133e3651abafd48b8c73a51abd",
+      "experiment_id": "L0_PUSH_03",
+      "source_run": "20261122T195454Z_level0_core_s0",
+      "outcome": "changed",
+      "original_record_count": 1,
+      "split": "train",
+      "changed_cells": 132
+    },
+    {
+      "pair_hash": "b719ebb86340332b9b867681d2ed78821be1c2ecdd25d1076b187b1cbfd7dcff",
+      "experiment_id": "EXP_L1_C_044",
+      "source_run": "20261122T195612Z_multistate_sweep_s0",
+      "outcome": "changed",
+      "original_record_count": 2,
+      "split": "train",
+      "changed_cells": 110
+    },
+    {
+      "pair_hash": "bf26707dbee5c3b0ee2123ecc73bb229b94675dbf2dbbc9dad12c80631ab093a",
+      "experiment_id": "BATCH_S0_O00211",
+      "source_run": "20261122T191859Z",
+      "outcome": "changed",
+      "original_record_count": 7,
+      "split": "train",
+      "changed_cells": 109
+    },
+    {
+      "pair_hash": "bf896b11089826d40705368df92461bd2713523113a6b0e1bdd688fb58e2a05d",
+      "experiment_id": "EXP_L2_C_005",
+      "source_run": "20261122T195612Z_multistate_sweep_s0",
+      "outcome": "changed",
+      "original_record_count": 24,
+      "split": "train",
+      "changed_cells": 91
+    },
+    {
+      "pair_hash": "c02d3daa6f46d881e772d74da1446a7fb6d8baa4c4062e2ea19bea1dca16267d",
+      "experiment_id": "BATCH_S0_O00061",
+      "source_run": "20261122T191859Z",
+      "outcome": "changed",
+      "original_record_count": 4,
+      "split": "train",
+      "changed_cells": 147
+    },
+    {
+      "pair_hash": "c2483acd379e56d9c24ad2cf446ac915dab010bad969e299fd919b8c52d6ad80",
+      "experiment_id": "L2_E06_ACTION5_x1",
+      "source_run": "level2_20261120T020357Z",
+      "outcome": "changed",
+      "original_record_count": 2,
+      "split": "train",
+      "changed_cells": 30
+    },
+    {
+      "pair_hash": "c43d0a9dff6881c4a37f4f581547d122896886d29461a0cc26d0241314320b53",
+      "experiment_id": "L0_PUSH_00",
+      "source_run": "20261122T195454Z_level0_core_s0",
+      "outcome": "changed",
+      "original_record_count": 1,
+      "split": "train",
+      "changed_cells": 185
+    },
+    {
+      "pair_hash": "c590843e5e8ec9271f822e2ca7154fbc4302144b0ac0568f9b33227a26ea4a07",
+      "experiment_id": "BATCH_S0_O00224",
+      "source_run": "20261122T191859Z",
+      "outcome": "changed",
+      "original_record_count": 2,
+      "split": "train",
+      "changed_cells": 148
+    },
+    {
+      "pair_hash": "c95113e9e769d68c3f87501c440177723f11e36c2bd9b265cc0826f8dba082a0",
+      "experiment_id": "L2_UNDO_02",
+      "source_run": "20261122T195458Z_level2_branch_s0",
+      "outcome": "changed",
+      "original_record_count": 4,
+      "split": "train",
+      "changed_cells": 1
+    },
+    {
+      "pair_hash": "c990c170bea6b276e866d4c5ff265ca1666f3b19f28bd6068ae937cdd59a41c0",
+      "experiment_id": "BATCH_S0_O00153",
+      "source_run": "20261122T191859Z",
+      "outcome": "changed",
+      "original_record_count": 8,
+      "split": "train",
+      "changed_cells": 147
+    },
+    {
+      "pair_hash": "cca630c3778b296c0b30c4d027eb8f841922f166570704e541d714160389725e",
+      "experiment_id": "EXP_L1_C_046",
+      "source_run": "20261122T195612Z_multistate_sweep_s0",
+      "outcome": "changed",
+      "original_record_count": 2,
+      "split": "train",
+      "changed_cells": 103
+    },
+    {
+      "pair_hash": "ce4cb547c92e27b2dde8970a7d828a2be4d1f09c9d6df381cbff7f6be666893c",
+      "experiment_id": "BATCH_S0_O00000",
+      "source_run": "20261122T191859Z",
+      "outcome": "changed",
+      "original_record_count": 3,
+      "split": "train",
+      "changed_cells": 183
+    },
+    {
+      "pair_hash": "d162d3bfef58d7bff9e677dfccf72ef54702ee55d67693c5af0a7cbf458d7e9d",
+      "experiment_id": "BATCH_S0_O00047",
+      "source_run": "20261122T191859Z",
+      "outcome": "changed",
+      "original_record_count": 19,
+      "split": "train",
+      "changed_cells": 110
+    },
+    {
+      "pair_hash": "d6c9701030a8de532cc318e7aa61e05950a83546de95f06b79a1654181075b4b",
+      "experiment_id": "L2_E01_ACTION4",
+      "source_run": "level2_20261120T015752Z",
+      "outcome": "changed",
+      "original_record_count": 2,
+      "split": "train",
+      "changed_cells": 487
+    },
+    {
+      "pair_hash": "e450e6730c2b83accd4f4cd7d6dc089ab474e98bd8afb928350bda99829a3f65",
+      "experiment_id": "EXP_L2_C_023",
+      "source_run": "20261122T195612Z_multistate_sweep_s0",
+      "outcome": "changed",
+      "original_record_count": 24,
+      "split": "train",
+      "changed_cells": 73
+    },
+    {
+      "pair_hash": "e64578d6d9f5166e57022f3badd09122ee10594c03bddbefbee3536db11f23c5",
+      "experiment_id": "E04_click_obj04_c0",
+      "source_run": "20261120T012831Z",
+      "outcome": "no_visible_change",
+      "original_record_count": 18,
+      "split": "train",
+      "changed_cells": 0
+    },
+    {
+      "pair_hash": "e92425153641528c01933ffae2a7bf333b8c08f65e9f9a4fc99b542dba592a24",
+      "experiment_id": "BATCH_S0_O00049",
+      "source_run": "20261122T191859Z",
+      "outcome": "changed",
+      "original_record_count": 6,
+      "split": "train",
+      "changed_cells": 183
+    },
+    {
+      "pair_hash": "ecf8ab18e491939bcc9ee4eeb2af51f2330a84565144bb7a849ff2df43a0cc8c",
+      "experiment_id": "EXP_0000",
+      "source_run": "20261122T191754Z",
+      "outcome": "changed",
+      "original_record_count": 12,
+      "split": "train",
+      "changed_cells": 109
+    },
+    {
+      "pair_hash": "ed6e470413c16707357f8c43a45ec5899dca7d1247d4fc4e6d65eb1d346421e2",
+      "experiment_id": "BATCH_S0_O00238",
+      "source_run": "20261122T191859Z",
+      "outcome": "changed",
+      "original_record_count": 2,
+      "split": "train",
+      "changed_cells": 184
+    },
+    {
+      "pair_hash": "eee9ffe1ec18baa412847e2af2bfa6a53242096ac5d064c2c6dd322a7b16317e",
+      "experiment_id": "EXP2_L2_CU_026",
+      "source_run": "20261122T195633Z_multistate_wave2_s0",
+      "outcome": "changed",
+      "original_record_count": 140,
+      "split": "train",
+      "changed_cells": 1
+    },
+    {
+      "pair_hash": "f03cab9e94cb7f73b1ee8cb4e7b122573b52831071eebc8428bff47d028a80b6",
+      "experiment_id": "EXP2_L2_CU_134",
+      "source_run": "20261122T195633Z_multistate_wave2_s0",
+      "outcome": "changed",
+      "original_record_count": 10,
+      "split": "train",
+      "changed_cells": 29
+    },
+    {
+      "pair_hash": "f153debf78c543f9729ae9742cfac9b6e909c382f5a6a277326e2909140f339b",
+      "experiment_id": "EXP2_L0_T3_058",
+      "source_run": "20261122T195633Z_multistate_wave2_s0",
+      "outcome": "changed",
+      "original_record_count": 8,
+      "split": "train",
+      "changed_cells": 183
+    },
+    {
+      "pair_hash": "f56d04b6169f45d2661cb6281aa0d8f3d38f830f4b879073fde8cc395cd73be5",
+      "experiment_id": "BATCH_S0_O00149",
+      "source_run": "20261122T191859Z",
+      "outcome": "changed",
+      "original_record_count": 31,
+      "split": "train",
+      "changed_cells": 2
+    },
+    {
+      "pair_hash": "fdf0d62bcbabcd755699c4587012455900ff25e751f95c41bc1ccdef09b9364a",
+      "experiment_id": "L2_E04_click_grey",
+      "source_run": "level2_20261120T015752Z",
+      "outcome": "changed",
+      "original_record_count": 1,
+      "split": "train",
+      "changed_cells": 29
+    },
+    {
+      "pair_hash": "3d33f9660bd04daab247fdf8eb403f27abb876d682faed95f1fbfab7877a3af8",
+      "experiment_id": "EXP2_L1_C2_127",
+      "source_run": "20261122T195633Z_multistate_wave2_s0",
+      "outcome": "changed",
+      "original_record_count": 4,
+      "split": "validation",
+      "changed_cells": 94
+    },
+    {
+      "pair_hash": "4c75af750258ba3a5ce599139aa2234c2134927f4b6fbfdd629ccd3cf07517f2",
+      "experiment_id": "BATCH_S0_O00080",
+      "source_run": "20261122T191859Z",
+      "outcome": "changed",
+      "original_record_count": 6,
+      "split": "validation",
+      "changed_cells": 183
+    },
+    {
+      "pair_hash": "52e0587343884f17a15cc7156a0286accb5e19b001d63e181e38a6bbba224be6",
+      "experiment_id": "BATCH_S0_O00185",
+      "source_run": "20261122T191859Z",
+      "outcome": "changed",
+      "original_record_count": 21,
+      "split": "validation",
+      "changed_cells": 1
+    },
+    {
+      "pair_hash": "6f552d14904fff0edfb1a0394ea7293e6a9b26fe2cf4fe22b1f2e2410ffa3d56",
+      "experiment_id": "E01_ACTION4",
+      "source_run": "20261120T012831Z",
+      "outcome": "changed",
+      "original_record_count": 5,
+      "split": "validation",
+      "changed_cells": 109
+    },
+    {
+      "pair_hash": "788fe8ebe31f34899f61f3d74cb8c12f21407988053309e9e77184fe30499bf4",
+      "experiment_id": "BATCH_S0_O00045",
+      "source_run": "20261122T191859Z",
+      "outcome": "changed",
+      "original_record_count": 6,
+      "split": "validation",
+      "changed_cells": 147
+    },
+    {
+      "pair_hash": "8e4ab494372d0eadeb81829e167b5393b02e0a0780b4d87ba5bec97e7eeca9c4",
+      "experiment_id": "BATCH_S0_O00226",
+      "source_run": "20261122T191859Z",
+      "outcome": "changed",
+      "original_record_count": 2,
+      "split": "validation",
+      "changed_cells": 112
+    },
+    {
+      "pair_hash": "9e18d149bbf1569c996a4f70ae9af0b4e6390e1ced3e3cb76b51e2015722741a",
+      "experiment_id": "BATCH_S0_O00237",
+      "source_run": "20261122T191859Z",
+      "outcome": "changed",
+      "original_record_count": 1,
+      "split": "validation",
+      "changed_cells": 154
+    },
+    {
+      "pair_hash": "9ff7d204966a63973451c2fa1e9c3469032b8a64eb19aec7021e2cb76ed9ae96",
+      "experiment_id": "EXP2_L1_C2_126",
+      "source_run": "20261122T195633Z_multistate_wave2_s0",
+      "outcome": "changed",
+      "original_record_count": 2,
+      "split": "validation",
+      "changed_cells": 145
+    },
+    {
+      "pair_hash": "a15cbc8d8f161856ea97011ef44d034e09412783c724b3e0fd28c6a7a69811c0",
+      "experiment_id": "L2_E06_ACTION5_x3",
+      "source_run": "level2_20261120T020357Z",
+      "outcome": "changed",
+      "original_record_count": 1,
+      "split": "validation",
+      "changed_cells": 32
+    },
+    {
+      "pair_hash": "a604c1bd68a877360b81d333480881e619b74936f2a8dfca39c56a76d3c5df36",
+      "experiment_id": "L0_PUSH_02",
+      "source_run": "20261122T195454Z_level0_core_s0",
+      "outcome": "changed",
+      "original_record_count": 1,
+      "split": "validation",
+      "changed_cells": 186
+    },
+    {
+      "pair_hash": "0a4d54ca2c5b4cd88e22553a6535d0070719d9b5edaa1ec967a88f99746d8aad",
+      "experiment_id": "EXP2_L1_C2_006",
+      "source_run": "20261122T195633Z_multistate_wave2_s0",
+      "outcome": "changed",
+      "original_record_count": 34,
+      "split": "test",
+      "changed_cells": 371
+    },
+    {
+      "pair_hash": "0b09caad750dc8b9b879561e3635db3a0304653bc28ae70c502b7aada4b4293a",
+      "experiment_id": "BATCH_S0_O00068",
+      "source_run": "20261122T191859Z",
+      "outcome": "changed",
+      "original_record_count": 19,
+      "split": "test",
+      "changed_cells": 110
+    },
+    {
+      "pair_hash": "14295a1742279f8fb1352f2c4585b50eb00f1785b8ce65690824ecc9f5349869",
+      "experiment_id": "L0_UNDO_03",
+      "source_run": "20261122T195454Z_level0_core_s0",
+      "outcome": "changed",
+      "original_record_count": 19,
+      "split": "test",
+      "changed_cells": 110
+    },
+    {
+      "pair_hash": "211cf43ecb11edf4ea6b170c8d0fcf40bded66059f627e1b76d1f685f3c6ff90",
+      "experiment_id": "L2_DIR_01",
+      "source_run": "20261122T195458Z_level2_branch_s0",
+      "outcome": "changed",
+      "original_record_count": 1,
+      "split": "test",
+      "changed_cells": 91
+    },
+    {
+      "pair_hash": "28f6b2704e7b4eb9cdb672599b8ff690c4e7acf63e6b3f09058501f0b561c554",
+      "experiment_id": "L2_E07b_solve_with_click",
+      "source_run": "level2_20261120T020357Z",
+      "outcome": "level_progress",
+      "original_record_count": 2,
+      "split": "test",
+      "changed_cells": 784
+    },
+    {
+      "pair_hash": "2e38f5f4a06717ef91cd9f8ec28b3347f629deb2f6f9dceefbe9219253317cd1",
+      "experiment_id": "BATCH_S0_O00084",
+      "source_run": "20261122T191859Z",
+      "outcome": "changed",
+      "original_record_count": 6,
+      "split": "test",
+      "changed_cells": 147
+    },
+    {
+      "pair_hash": "4ce8099becb21f89079bfcb35b9df9de52e5e7c3a88e15136590f0bbfa26fac0",
+      "experiment_id": "EXP2_L1_C2_092",
+      "source_run": "20261122T195633Z_multistate_wave2_s0",
+      "outcome": "changed",
+      "original_record_count": 2,
+      "split": "test",
+      "changed_cells": 127
+    },
+    {
+      "pair_hash": "534464c1f16bf6620186a5adab67dfbc9180f92d3052cd59fb820f7d2dcabb12",
+      "experiment_id": "EXP2_L0_T3_073",
+      "source_run": "20261122T195633Z_multistate_wave2_s0",
+      "outcome": "changed",
+      "original_record_count": 21,
+      "split": "test",
+      "changed_cells": 111
+    },
+    {
+      "pair_hash": "64e4dc09102c09f70e5b9aa7ec0876d66ba74a9634a21db61bedab686fb98242",
+      "experiment_id": "E05_ACTION1_run1",
+      "source_run": "20261120T012831Z",
+      "outcome": "changed",
+      "original_record_count": 4,
+      "split": "test",
+      "changed_cells": 146
+    },
+    {
+      "pair_hash": "67a61c3c5a80a960652df92462241ef13211dbd692e78e1e6b6e56d27113f175",
+      "experiment_id": "L1_TO_L2_ACT5",
+      "source_run": "20261122T195456Z_level1_branch_s0",
+      "outcome": "changed",
+      "original_record_count": 1,
+      "split": "test",
+      "changed_cells": 496
+    },
+    {
+      "pair_hash": "748d2ae8e3062a565d42c30ee472e94ec8e5427253866063e1e87a173ef497b9",
+      "experiment_id": "EXP_L1_C_055",
+      "source_run": "20261122T195612Z_multistate_sweep_s0",
+      "outcome": "changed",
+      "original_record_count": 22,
+      "split": "test",
+      "changed_cells": 397
+    },
+    {
+      "pair_hash": "9a5937bf61b66de44fa118f8d0a709f525e53495c6190bdc43e51e6e0a11b324",
+      "experiment_id": "L1_MOVE_02",
+      "source_run": "20261122T195456Z_level1_branch_s0",
+      "outcome": "changed",
+      "original_record_count": 1,
+      "split": "test",
+      "changed_cells": 372
+    },
+    {
+      "pair_hash": "ce91a69f9103c7b7304d085e9e55db5fca76f5003baf32616fc81900a889902e",
+      "experiment_id": "BATCH_S0_O00012",
+      "source_run": "20261122T191859Z",
+      "outcome": "changed",
+      "original_record_count": 6,
+      "split": "test",
+      "changed_cells": 147
+    },
+    {
+      "pair_hash": "db989660f828c12c89e8ee6312c913e69d32953ef2da0c15b5b21665e7674c91",
+      "experiment_id": "L1_MOVE_03",
+      "source_run": "20261122T195456Z_level1_branch_s0",
+      "outcome": "changed",
+      "original_record_count": 1,
+      "split": "test",
+      "changed_cells": 453
+    },
+    {
+      "pair_hash": "df26b281ab743552eb6e942345a0dbc7220182c7122a4aa9f38a67ce08bb2d94",
+      "experiment_id": "E01_ACTION3",
+      "source_run": "20261120T012831Z",
+      "outcome": "changed",
+      "original_record_count": 6,
+      "split": "test",
+      "changed_cells": 109
+    },
+    {
+      "pair_hash": "e97b7e62db4a7535fadd9baf4d82ff0fcf0dde46896df50ad15705d43980c5f1",
+      "experiment_id": "L2_DIR_00",
+      "source_run": "20261122T195458Z_level2_branch_s0",
+      "outcome": "changed",
+      "original_record_count": 1,
+      "split": "test",
+      "changed_cells": 477
+    },
+    {
+      "pair_hash": "ec13d43187996956163abfba13bba49c3490dbe128c5a02d4e99bc249bc29811",
+      "experiment_id": "EXP_L1_C_052",
+      "source_run": "20261122T195612Z_multistate_sweep_s0",
+      "outcome": "no_visible_change",
+      "original_record_count": 111,
+      "split": "test",
+      "changed_cells": 0
+    }
+  ]
+}
