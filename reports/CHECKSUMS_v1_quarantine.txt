@@ -1,0 +1,6 @@
+2026-12-24T17:39:02Z
+bd2cc01becc9e3561cb2764c5803862bc975d35595626b3755d3c8bf73b4f2ed  adapters/ar25_lora_v1/adapters.safetensors
+320a56f1bff77d58a6f437e9a9a13cd0507781221e15f2e999537524348e4fde  adapters/ar25_lora_v1/adapter_config.json
+--- quarantined ---
+4e8b03e1e47ee03021f26cbdef68e33522b18a865c441d13e50e7982f66b1b31  adapters/ar25_lora_v2/adapters.safetensors
+c12282e021fc9a605490d5b0460ab094a4861ae76fb9324a64fbc23b682c47d6  adapters/ar25_lora_v2_1/adapters.safetensors

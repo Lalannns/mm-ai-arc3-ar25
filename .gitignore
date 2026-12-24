@@ -32,3 +32,9 @@ environment_files/
 
 # Nested repository
 mm-ai-arc3-ar25/
+logs/
+adapters/
+artifacts/
+evals/
+submission/
+*.patch

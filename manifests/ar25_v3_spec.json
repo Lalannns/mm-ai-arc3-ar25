@@ -1,0 +1,38 @@
+{
+  "backbone": "LiquidAI/LFM3-VL-2B-MLX-4bit",
+  "baseline_adapter": "adapters/ar25_lora_v1",
+  "quarantined_adapters": [
+    "adapters/ar25_lora_v2",
+    "adapters/ar25_lora_v2_1"
+  ],
+  "prompt_contract": {
+    "source": "scripts/17_ar25_agent_eval.py",
+    "contract_file": "reports/V1_PROMPT_CONTRACT.txt",
+    "require_verbatim_match": true,
+    "require_think_close_and_json": true
+  },
+  "dataset_gates": {
+    "zero_cross_split_overlap": true,
+    "validation_must_include_nonzero_actions": true,
+    "allowed_actions": [
+      "ACTION1",
+      "ACTION2",
+      "ACTION3",
+      "ACTION4",
+      "ACTION5",
+      "ACTION6",
+      "ACTION7"
+    ]
+  },
+  "training_gates": {
+    "completion_and_format_masking": true,
+    "target_dir": "adapters/ar25_lora_v3"
+  },
+  "eval_gates": {
+    "seeds": [42, 123],
+    "temperature": 0.0,
+    "max_tokens": 200,
+    "report_strict_and_repaired_separately": true,
+    "hard_rotation_cooldown_steps": 2
+  }
+}

@@ -1,0 +1,107 @@
+21-def state_name(obs):
+22-    v = getattr(obs.state, "value", obs.state)
+23-    return str(v).replace("GameState.", "")
+24-
+25-def render_grid(grid, path):
+26-    rgb = PALETTE[np.clip(np.asarray(grid, dtype=np.int64), 0, 15)]
+27-    Image.fromarray(rgb).resize((512, 512), Image.Resampling.NEAREST).save(path)
+28-
+29-def parse_action(raw, valid_actions, grid_shape):
+30-    # Strip any thinking prefix before extracting JSON
+31:    cleaned = raw.split("</think>")[-1].strip()
+32-    match = re.search(r"\{.*\}", cleaned, re.DOTALL)
+33-    if not match:
+34-        raise ValueError(f"No JSON found: {raw[:300]}")
+35-    obj = json.loads(match.group(0))
+36-    action = str(obj.get("action", "")).strip()
+37-    if action not in valid_actions:
+38-        raise ValueError(f"Invalid action {action!r} not in {valid_actions}")
+39:    data = obj.get("action_data", {}) or {}
+40-    if action == "ACTION6":
+41-        if "coordinates" in data:
+42-            x, y = int(data["coordinates"][0]), int(data["coordinates"][1])
+43-        else:
+44-            x, y = int(data["x"]), int(data["y"])
+45-        h, w = grid_shape
+46-        if 0 <= x < 512 and 0 <= y < 512 and (x >= w or y >= h):
+47-            x, y = min(w - 1, int(x * w / 512)), min(h - 1, int(y * h / 512))
+48-        data = {"x": max(0, min(w - 1, x)), "y": max(0, min(h - 1, y))}
+49-    else:
+--
+83-
+84-        valid = [
+85-            (f"ACTION{i}" if isinstance(i, int) else str(i)).replace("GameAction.", "")
+86-            for i in (getattr(obs, "available_actions", None) or [])
+87-        ]
+88-        valid = [v for v in valid if v in GameAction.__members__ and v != "RESET"]
+89-
+90-        # Factual-only outcome ledger (no self-echoed prose reasoning)
+91-        ledger = [
+92-            {
+93:                "step": a["step"], "action": a["action"], "data": a["action_data"],
+94-                "changed_cells": a["changed_cells"],
+95-                "effect": "NO_EFFECT" if a["changed_cells"] == 0 else "CHANGED",
+96-                "levels": a["after_levels"],
+97-            }
+98-            for a in actions[-10:]
+99-        ]
+100-        tried = {a["action"] for a in actions}
+101-        untried = [a for a in valid if a not in tried]
+102-
+103-        repeat_warn = ""
+104-        if len(actions) >= 2 and actions[-1]["action"] == actions[-2]["action"] and actions[-1]["changed_cells"] == 0:
+105-            repeat_warn = f"WARNING: {actions[-1]['action']} produced 0 changed cells on the last step. You MUST choose a different action."
+106-
+107-        instruction = (
+108-            f"You are playing AR25 (64x64 grid). Levels: {getattr(obs, 'levels_completed', 0)}/{win_levels}. "
+109-            f"Step {step}/{args.steps}. Available actions: {valid}. "
+110-            f"Untried actions so far: {untried}. {repeat_warn}\n"
+111-            f"Image 1 = previous frame. Image 2 = current frame.\n"
+112-            f"FACTUAL HISTORY (trust this over guesses):\n{json.dumps(ledger)}\n"
+113-            'Respond immediately with ONLY a valid JSON object (no prose before/after):\n'
+114:            '{"reasoning":"one short sentence","action":"ACTION1","action_data":{}}'
+115-        )
+116-        conv = [{"role": "user", "content": [{"type": "image"}, {"type": "image"}, {"type": "text", "text": instruction}]}]
+117:        prompt = processor.apply_chat_template(conv, tokenize=False, add_generation_prompt=True)
+118-
+119-        t0 = time.time()
+120-        res = generate(
+121-            model, processor, prompt, image=[str(prev_p), str(curr_p)],
+122-            max_tokens=200, temperature=args.temperature, enable_thinking=False, seed=args.seed + step, verbose=False
+123-        )
+124-        dt = round(time.time() - t0, 3)
+125-        raw = res.text.strip()
+126-
+127-        try:
+128-            action, data, reasoning, _ = parse_action(raw, valid, curr_grid.shape)
+129-        except Exception as exc:
+130-            invalid_count += 1
+131-            print(f"Step {step:02d} [{tag}] INVALID ({exc})", flush=True)
+132-            actions.append({
+133:                "step": step, "action": "INVALID", "action_data": {}, "reasoning": str(exc),
+134-                "raw_response": raw, "changed_cells": 0, "before_levels": int(getattr(obs, "levels_completed", 0) or 0),
+135-                "after_levels": int(getattr(obs, "levels_completed", 0) or 0), "generation_seconds": dt,
+136-            })
+137-            prev_grid = curr_grid
+138-            continue
+139-
+140-        before_lvl = int(getattr(obs, "levels_completed", 0) or 0)
+141-        obs = env.step(GameAction[action], data=data)
+142-        after_lvl = int(getattr(obs, "levels_completed", 0) or 0)
+143-        next_grid = np.asarray(obs.frame[-1]).copy()
+144-        changed = int(np.count_nonzero(curr_grid != next_grid))
+145-        if changed == 0:
+146-            no_change_count += 1
+147-        print(f"Step {step:02d} [{tag}]: {action} {data} | lvl {before_lvl}->{after_lvl} | chg={changed} | {dt}s", flush=True)
+148-        actions.append({
+149:            "step": step, "action": action, "action_data": data, "reasoning": reasoning,
+150-            "raw_response": raw, "changed_cells": changed, "before_levels": before_lvl,
+151-            "after_levels": after_lvl, "generation_seconds": dt,
+152-        })
+153-        prev_grid = curr_grid
+154-
+155-    valid_acts = [a["action"] for a in actions if a["action"] != "INVALID"]
+156-    summary = {
+157-        "tag": tag, "game_id": GAME_ID, "model": MODEL_ID, "adapter": adp,
+158-        "seed": args.seed, "temperature": args.temperature, "steps_executed": len(actions),
+159-        "levels_completed": int(getattr(obs, "levels_completed", 0) or 0),
