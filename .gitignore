@@ -38,3 +38,15 @@ artifacts/
 evals/
 submission/
 *.patch
+adapters/
+artifacts/
+data/
+evals/
+submission/
+*.patch
+reports/ar25_lora_v1/game_eval/
+reports/ar25_lora_v1/game_eval_hardened/
+reports/ar25_lora_v1/game_eval_v2/
+reports/ar25_lora_v2/
+reports/ar25_lora_v2_1/
+reports/ar25_base/
